@@ -1,0 +1,9 @@
+[submodule "src/cool"]
+	path = src/cool
+	url = https://github.com/owenroberts/cool
+[submodule "src/doodoo"]
+	path = src/doodoo
+	url = https://github.com/owenroberts/doodoo
+[submodule "src/oi"]
+	path = src/oi
+	url = https://github.com/owenroberts/oi
